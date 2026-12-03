@@ -1,233 +1,149 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-        <meta http-equiv="X-Frame-Options" content="DENY">
-        <meta http-equiv="pragma" content="no-cache"/>
-        <meta name="description" content="Play retro bowl unblocked">
-        <meta name="keywords" content="unblocked games, ad blocker, retro bowl, slope, run 3, web games, online games, fun, tags">
-        <meta name="robots" content="index, follow">
-        <meta name="apple-mobile-web-app-capable" content="yes" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0" />
-        <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-        <meta charset="utf-8"/>
-        <!-- Global site tag (gtag.js) - Google Analytics -->
-        <script async src="https://www.googletagmanager.com/gtag/js?id=G-XLKQYDCPMG"></script>
-        <script>
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          gtag('js', new Date());
+<head>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta http-equiv="X-Frame-Options" content="DENY">
+    <meta http-equiv="pragma" content="no-cache"/>
+    <meta name="description" content="Play retro bowl unblocked">
+    <meta name="keywords" content="unblocked games, ad blocker, retro bowl, slope, run 3, web games, online games, fun, tags">
+    <meta name="robots" content="index, follow">
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta charset="utf-8"/>
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XLKQYDCPMG"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-XLKQYDCPMG');
+    </script>
 
-          gtag('config', 'G-XLKQYDCPMG');
-        </script>
+    <title>Retro Bowl | Unblocked</title>
 
-        <title>Retro Bowl | Unblocked</title>
+    <style>
+        html, body {
+          background: #000000;
+          color: #cccccc;
+          margin: 0px;
+          padding: 42px 0px 0px 0px;
+          border: 0px;
+          font-family: "Courier New", Courier, monospace;
+          overflow-x: hidden;
+        }
+        #owner-bar {
+          position: fixed;
+          top: 0px;
+          left: 0px;
+          right: 0px;
+          height: 30px;
+          z-index: 2147483647;
+          padding: 6px 8px;
+          background: #111111;
+          border-bottom: 1px solid #333333;
+          display: flex;
+          align-items: center;
+        }
+        #owner-hack-toggle {
+          background: #222222;
+          color: #00ff66;
+          border: 1px solid #00ff66;
+          padding: 5px 12px;
+          cursor: pointer;
+          font-family: inherit;
+          font-size: 12px;
+          font-weight: bold;
+        }
+        #owner-hack-toggle:hover {
+          background: #004d1f;
+        }
+        #owner-hack-panel {
+          display: none;
+          position: fixed;
+          top: 46px;
+          left: 8px;
+          z-index: 2147483647;
+          width: 260px;
+          background-color: #1a1a1a;
+          color: #00ff66;
+          border: 2px solid #00ff66;
+          padding: 12px;
+          box-shadow: 0 4px 20px rgba(0, 0, 0, 0.9);
+        }
+        canvas {
+          image-rendering: optimizeSpeed;
+          -webkit-interpolation-mode: nearest-neighbor;
+          -ms-touch-action: none;
+          margin: 0px;
+          padding: 0px;
+          border: 0px;
+          display: block;
+          position: relative;
+          z-index: 1;
+        }
+        :-webkit-full-screen #canvas {
+          width: 100%;
+          height: 100%;
+        }
+        div.gm4html5_div_class {
+          position: relative;
+          z-index: 1;
+          margin: 0px;
+          padding: 0px;
+          border: 0px;
+        }
+        /* START - Login Dialog Box */
+        div.gm4html5_login {
+          padding: 20px;
+          position: absolute;
+          border: solid 2px #000000;
+          background-color: #404040;
+          color: #00ff00;
+          border-radius: 15px;
+          box-shadow: #101010 20px 20px 40px;
+        }
+        div.gm4html5_cancel_button {
+          float: right;
+        }
+        div.gm4html5_login_button {
+          float: left;
+        }
+        div.gm4html5_login_header {
+          text-align: center;
+        }
+        /* END - Login Dialog Box */
+        :-webkit-full-screen {
+          width: 100%;
+          height: 100%;
+        }
+        .hack-btn {
+          background-color: #262626;
+          color: #ffffff;
+          border: 1px solid #00ff66;
+          padding: 6px 10px;
+          cursor: pointer;
+          text-align: left;
+          font-family: inherit;
+          font-size: 12px;
+        }
+        .hack-btn:hover {
+          background-color: #004d1f;
+        }
+    </style>
+</head>
 
-        <style>
-            html, body {
-              background: #000000;
-              color: #cccccc;
-              margin: 0px;
-              padding: 46px 0px 0px 0px;
-              border: 0px;
-              font-family: "Courier New", Courier, monospace;
-              overflow-x: hidden;
-            }
-            #owner-bar {
-              position: fixed;
-              top: 0px;
-              left: 0px;
-              right: 0px;
-              z-index: 2147483647;
-              padding: 6px 8px;
-              background: #111111;
-              border-bottom: 1px solid #333333;
-            }
-            #owner-hack-toggle {
-              background: #222222;
-              color: #00ff66;
-              border: 1px solid #00ff66;
-              padding: 6px 12px;
-              cursor: pointer;
-              font-family: inherit;
-              font-size: 12px;
-            }
-            #owner-hack-panel {
-              display: none;
-              position: fixed;
-              top: 46px;
-              left: 10px;
-              z-index: 2147483647;
-              width: 260px;
-              background-color: #1a1a1a;
-              color: #00ff66;
-              border: 2px solid #00ff66;
-              padding: 12px;
-              box-shadow: 0 0 15px rgba(0, 255, 102, 0.35);
-            }
-            canvas {
-              image-rendering: optimizeSpeed;
-              -webkit-interpolation-mode: nearest-neighbor;
-              -ms-touch-action: none;
-              margin: 0px;
-              padding: 0px;
-              border: 0px;
-              display: block;
-              position: relative;
-              z-index: 1;
-            }
-            :-webkit-full-screen #canvas {
-              width: 100%;
-              height: 100%;
-            }
-            div.gm4html5_div_class {
-              position: relative;
-              z-index: 1;
-              margin: 0px;
-              padding: 0px;
-              border: 0px;
-            }
-            /* START - Login Dialog Box */
-            div.gm4html5_login {
-              padding: 20px;
-              position: absolute;
-              border: solid 2px #000000;
-              background-color: #404040;
-              color: #00ff00;
-              border-radius: 15px;
-              box-shadow: #101010 20px 20px 40px;
-            }
-            div.gm4html5_cancel_button {
-              float: right;
-            }
-            div.gm4html5_login_button {
-              float: left;
-            }
-            div.gm4html5_login_header {
-              text-align: center;
-            }
-            /* END - Login Dialog Box */
-            :-webkit-full-screen {
-              width: 100%;
-              height: 100%;
-            }
-            .hack-btn {
-              background-color: #262626;
-              color: #ffffff;
-              border: 1px solid #00ff66;
-              padding: 6px 10px;
-              cursor: pointer;
-              text-align: left;
-              font-family: inherit;
-              font-size: 12px;
-            }
-            .hack-btn:hover {
-              background-color: #004d1f;
-            }
-        </style>
-    </head>
+<body>
+    <div id="owner-bar">
+        <button id="owner-hack-toggle" type="button">🏈 Owner Hack</button>
+    </div>
 
-    <body>
-        <div id="owner-bar">
-            <button id="owner-hack-toggle" type="button">Owner Hack</button>
+    <div id="owner-hack-panel">
+        <div style="display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid #00ff66; padding-bottom:6px; margin-bottom:10px;">
+            <strong>OWNER SUITE</strong>
+            <button id="close-owner-hack" type="button" style="background:none; border:none; color:#00ff66; cursor:pointer; font-weight:bold;">[X]</button>
         </div>
-
-        <div id="owner-hack-panel">
-            <div style="display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid #00ff66; padding-bottom:6px; margin-bottom:10px;">
-                <strong>OWNER SUITE</strong>
-                <button id="close-owner-hack" type="button" style="background:none; border:none; color:#00ff66; cursor:pointer; font-weight:bold;">[X]</button>
-            </div>
-            <div style="display:flex; flex-direction:column; gap:8px;">
-                <button class="hack-btn" id="hack-cc" type="button">+100 Coaching Credits</button>
-                <button class="hack-btn" id="hack-cap" type="button">Max Salary Cap ($500M)</button>
-                <button class="hack-btn" id="hack-morale" type="button">100% Team Morale &amp; Fans</button>
-                <button class="hack-btn" id="hack-stamina" type="button">Infinite Player Stamina</button>
-                <button class="hack-btn" id="hack-td" type="button">Instant Touchdown (+7)</button>
-            </div>
-            <p id="owner-hack-status" style="margin:10px 0 0; font-size:11px; color:#aaaaaa;">
-                Menu ready. Wire buttons to your save/game keys.
-            </p>
-        </div>
-
-        <div class="gm4html5_div_class" id="gm4html5_div_id">
-            <img src="html5game/splash.png" id="GM4HTML5_loadingscreen" alt="GameMaker:HTML5 loading screen" style="display:none;"/>
-            <canvas id="canvas" width="853" height="480">
-                <p>Your browser doesn't support HTML5 canvas.</p>
-            </canvas>
-        </div>
-
-        <script type="text/javascript" src="html5game/RetroBowl.js"></script>
-
-        <script>
-            (function() {
-                function fin(ok) {
-                    (function checkInit() {
-                        var _0x151adb = ['bG9jYWxob3N0', 'LnBva2kuY29t', 'LnBva2ktZ2RuLmNvbQ=='];
-                        var _0x219654 = true;
-                        var _0x558823 = window.location.hostname;
-                        for (var _0x220888 = 0x0; _0x220888 < _0x151adb.length; _0x220888++) {
-                            var _0x4a2f49 = atob(_0x151adb[_0x220888]);
-                            if (_0x558823.indexOf(_0x4a2f49, _0x558823.length - _0x4a2f49.length) !== -0x1) {
-                                _0x219654 = true;
-                                break;
-                            }
-                        }
-                        if (!_0x219654) {
-                            var _0xcff8e8 = 'aHR0cHM6Ly9wb2tpLmNvbS9zaXRlbG9jaw==';
-                            var _0x3296f7 = atob(_0xcff8e8);
-                            window.location.href = _0x3296f7;
-                            this.top.location !== this.location && (this.top.location = this.location);
-                        }
-                    }());
-                    window.PokiSDK_OK = ok;
-                    GameMaker_Init();
-                }
-                window.addEventListener("load", function(_) {
-                    window.PokiSDK_loadState = 0;
-                    if (window.PokiSDK) {
-                        PokiSDK.init().then(function() {
-                            fin(true);
-                        }).catch(function() {
-                            fin(false);
-                        });
-                    } else {
-                        window.PokiSDK = null;
-                        fin(false);
-                    }
-                });
-            })();
-        </script>
-
-        <script>
-            (function initOwnerHack() {
-                const toggleBtn = document.getElementById('owner-hack-toggle');
-                const closeBtn = document.getElementById('close-owner-hack');
-                const panel = document.getElementById('owner-hack-panel');
-                const statusEl = document.getElementById('owner-hack-status');
-
-                function setPanelOpen(isOpen) {
-                    panel.style.display = isOpen ? 'block' : 'none';
-                }
-
-                toggleBtn.addEventListener('click', function(e) {
-                    e.stopPropagation();
-                    const isOpen = panel.style.display === 'block';
-                    setPanelOpen(!isOpen);
-                });
-
-                closeBtn.addEventListener('click', function(e) {
-                    e.stopPropagation();
-                    setPanelOpen(false);
-                });
-
-                document.querySelectorAll('.hack-btn').forEach(function(btn) {
-                    btn.addEventListener('click', function(e) {
-                        e.stopPropagation();
-                        statusEl.textContent = 'Clicked "' + btn.textContent + '" — connect this ID to your game save data.';
-                        console.log('Owner Hack action triggered:', btn.id, Object.keys(localStorage));
-                    });
-                });
-            })();
-        </script>
-    </body>
-</html>
+        <div style="display:flex; flex-direction:column; gap:8px;">
+            <button class="hack-btn" id="hack-cc" type="button">+100 Coaching Credits</button>
+            <button class="hack-btn" id="hack-5000" type="button">Set 5,000 Coaching Credits</button>
+            <button class="hack-
