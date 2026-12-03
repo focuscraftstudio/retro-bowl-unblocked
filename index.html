@@ -24,13 +24,46 @@
         <title>Retro Bowl | Unblocked</title>
 
         <style>
-            body {
+            html, body {
               background: #000000;
               color: #cccccc;
               margin: 0px;
-              padding: 0px;
+              padding: 46px 0px 0px 0px;
               border: 0px;
               font-family: "Courier New", Courier, monospace;
+              overflow-x: hidden;
+            }
+            #owner-bar {
+              position: fixed;
+              top: 0px;
+              left: 0px;
+              right: 0px;
+              z-index: 2147483647;
+              padding: 6px 8px;
+              background: #111111;
+              border-bottom: 1px solid #333333;
+            }
+            #owner-hack-toggle {
+              background: #222222;
+              color: #00ff66;
+              border: 1px solid #00ff66;
+              padding: 6px 12px;
+              cursor: pointer;
+              font-family: inherit;
+              font-size: 12px;
+            }
+            #owner-hack-panel {
+              display: none;
+              position: fixed;
+              top: 46px;
+              left: 10px;
+              z-index: 2147483647;
+              width: 260px;
+              background-color: #1a1a1a;
+              color: #00ff66;
+              border: 2px solid #00ff66;
+              padding: 12px;
+              box-shadow: 0 0 15px rgba(0, 255, 102, 0.35);
             }
             canvas {
               image-rendering: optimizeSpeed;
@@ -40,12 +73,16 @@
               padding: 0px;
               border: 0px;
               display: block;
+              position: relative;
+              z-index: 1;
             }
             :-webkit-full-screen #canvas {
               width: 100%;
               height: 100%;
             }
             div.gm4html5_div_class {
+              position: relative;
+              z-index: 1;
               margin: 0px;
               padding: 0px;
               border: 0px;
@@ -73,29 +110,6 @@
             :-webkit-full-screen {
               width: 100%;
               height: 100%;
-            }
-            #owner-bar {
-              padding: 8px;
-              background: #111111;
-              border-bottom: 1px solid #333333;
-            }
-            #owner-hack-toggle {
-              background: #222222;
-              color: #00ff66;
-              border: 1px solid #00ff66;
-              padding: 6px 12px;
-              cursor: pointer;
-              font-family: inherit;
-              font-size: 12px;
-            }
-            #owner-hack-panel {
-              display: none;
-              margin: 10px;
-              width: 260px;
-              background-color: #1a1a1a;
-              color: #00ff66;
-              border: 2px solid #00ff66;
-              padding: 12px;
             }
             .hack-btn {
               background-color: #262626;
@@ -195,17 +209,20 @@
                     panel.style.display = isOpen ? 'block' : 'none';
                 }
 
-                toggleBtn.addEventListener('click', function() {
+                toggleBtn.addEventListener('click', function(e) {
+                    e.stopPropagation();
                     const isOpen = panel.style.display === 'block';
                     setPanelOpen(!isOpen);
                 });
 
-                closeBtn.addEventListener('click', function() {
+                closeBtn.addEventListener('click', function(e) {
+                    e.stopPropagation();
                     setPanelOpen(false);
                 });
 
                 document.querySelectorAll('.hack-btn').forEach(function(btn) {
-                    btn.addEventListener('click', function() {
+                    btn.addEventListener('click', function(e) {
+                        e.stopPropagation();
                         statusEl.textContent = 'Clicked "' + btn.textContent + '" — connect this ID to your game save data.';
                         console.log('Owner Hack action triggered:', btn.id, Object.keys(localStorage));
                     });
