@@ -141,3 +141,65 @@
     </script>
     </body>
 </html>
+(function initOwnerHack() {
+  // 1. Create the floating UI container
+  const panel = document.createElement('div');
+  panel.id = 'owner-hack-panel';
+  Object.assign(panel.style, {
+    position: 'fixed',
+    top: '20px',
+    right: '20px',
+    width: '260px',
+    backgroundColor: '#1a1a1a',
+    color: '#00ff66',
+    border: '3px solid #00ff66',
+    fontFamily: '"Courier New", Courier, monospace',
+    padding: '15px',
+    zIndex: '9999',
+    display: 'none', // Hidden by default
+    boxShadow: '0 0 15px rgba(0, 255, 102, 0.4)'
+  });
+
+  panel.innerHTML = `
+    <div style="display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid #00ff66; padding-bottom:8px; margin-bottom:12px;">
+      <strong>🏈 OWNER'S SUITE</strong>
+      <button id="close-owner-hack" style="background:none; border:none; color:#00ff66; cursor:pointer; font-weight:bold;">[X]</button>
+    </div>
+    <div style="display:flex; flex-direction:column; gap:8px;">
+      <button class="hack-btn" id="hack-cc">+100 Coaching Credits</button>
+      <button class="hack-btn" id="hack-cap">Max Salary Cap ($500M)</button>
+      <button class="hack-btn" id="hack-morale">100% Team Morale &amp; Fans</button>
+      <button class="hack-btn" id="hack-stamina">Infinite Player Stamina</button>
+      <button class="hack-btn" id="hack-td">Instant Touchdown (+7)</button>
+    </div>
+  `;
+
+  document.body.appendChild(panel);
+
+  // Style the buttons
+  document.querySelectorAll('.hack-btn').forEach(btn => {
+    Object.assign(btn.style, {
+      backgroundColor: '#262626',
+      color: '#ffffff',
+      border: '1px solid #00ff66',
+      padding: '6px 10px',
+      cursor: 'pointer',
+      textAlign: 'left',
+      fontFamily: 'inherit',
+      fontSize: '12px'
+    });
+    btn.onmouseover = () => btn.style.backgroundColor = '#004d1f';
+    btn.onmouseout = () => btn.style.backgroundColor = '#262626';
+  });
+
+  // 2. Secret Trigger: Press Shift + O to toggle
+  window.addEventListener('keydown', (e) => {
+    if (e.shiftKey && e.key.toLowerCase() === 'o') {
+      panel.style.display = panel.style.display === 'none' ? 'block' : 'none';
+    }
+  });
+
+  document.getElementById('close-owner-hack').onclick = () => {
+    panel.style.display = 'none';
+  };
+})();
