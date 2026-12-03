@@ -1,149 +1,254 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta http-equiv="X-Frame-Options" content="DENY">
-    <meta http-equiv="pragma" content="no-cache"/>
-    <meta name="description" content="Play retro bowl unblocked">
-    <meta name="keywords" content="unblocked games, ad blocker, retro bowl, slope, run 3, web games, online games, fun, tags">
-    <meta name="robots" content="index, follow">
-    <meta name="apple-mobile-web-app-capable" content="yes" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0" />
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-    <meta charset="utf-8"/>
-    <!-- Global site tag (gtag.js) - Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XLKQYDCPMG"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-XLKQYDCPMG');
-    </script>
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+<meta http-equiv="X-Frame-Options" content="DENY">
+<meta http-equiv="pragma" content="no-cache"/>
+<meta name="description" content="Play retro bowl unblocked">
+<meta name="keywords" content="unblocked games, ad blocker, retro bowl, slope, run 3, web games, online games, fun, tags">
+<meta name="robots" content="index, follow">
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<meta charset="utf-8"/>
+<title>Retro Bowl | Unblocked</title>
 
-    <title>Retro Bowl | Unblocked</title>
-
-    <style>
-        html, body {
-          background: #000000;
-          color: #cccccc;
-          margin: 0px;
-          padding: 42px 0px 0px 0px;
-          border: 0px;
-          font-family: "Courier New", Courier, monospace;
-          overflow-x: hidden;
-        }
-        #owner-bar {
-          position: fixed;
-          top: 0px;
-          left: 0px;
-          right: 0px;
-          height: 30px;
-          z-index: 2147483647;
-          padding: 6px 8px;
-          background: #111111;
-          border-bottom: 1px solid #333333;
-          display: flex;
-          align-items: center;
-        }
-        #owner-hack-toggle {
-          background: #222222;
-          color: #00ff66;
-          border: 1px solid #00ff66;
-          padding: 5px 12px;
-          cursor: pointer;
-          font-family: inherit;
-          font-size: 12px;
-          font-weight: bold;
-        }
-        #owner-hack-toggle:hover {
-          background: #004d1f;
-        }
-        #owner-hack-panel {
-          display: none;
-          position: fixed;
-          top: 46px;
-          left: 8px;
-          z-index: 2147483647;
-          width: 260px;
-          background-color: #1a1a1a;
-          color: #00ff66;
-          border: 2px solid #00ff66;
-          padding: 12px;
-          box-shadow: 0 4px 20px rgba(0, 0, 0, 0.9);
-        }
-        canvas {
-          image-rendering: optimizeSpeed;
-          -webkit-interpolation-mode: nearest-neighbor;
-          -ms-touch-action: none;
-          margin: 0px;
-          padding: 0px;
-          border: 0px;
-          display: block;
-          position: relative;
-          z-index: 1;
-        }
-        :-webkit-full-screen #canvas {
-          width: 100%;
-          height: 100%;
-        }
-        div.gm4html5_div_class {
-          position: relative;
-          z-index: 1;
-          margin: 0px;
-          padding: 0px;
-          border: 0px;
-        }
-        /* START - Login Dialog Box */
-        div.gm4html5_login {
-          padding: 20px;
-          position: absolute;
-          border: solid 2px #000000;
-          background-color: #404040;
-          color: #00ff00;
-          border-radius: 15px;
-          box-shadow: #101010 20px 20px 40px;
-        }
-        div.gm4html5_cancel_button {
-          float: right;
-        }
-        div.gm4html5_login_button {
-          float: left;
-        }
-        div.gm4html5_login_header {
-          text-align: center;
-        }
-        /* END - Login Dialog Box */
-        :-webkit-full-screen {
-          width: 100%;
-          height: 100%;
-        }
-        .hack-btn {
-          background-color: #262626;
-          color: #ffffff;
-          border: 1px solid #00ff66;
-          padding: 6px 10px;
-          cursor: pointer;
-          text-align: left;
-          font-family: inherit;
-          font-size: 12px;
-        }
-        .hack-btn:hover {
-          background-color: #004d1f;
-        }
-    </style>
+<style>
+body {
+  background: #000000;
+  color: #cccccc;
+  margin: 0px;
+  padding: 0px;
+  border: 0px;
+}
+canvas {
+  image-rendering: optimizeSpeed;
+  -webkit-interpolation-mode: nearest-neighbor;
+  -ms-touch-action: none;
+  margin: 0px;
+  padding: 0px;
+  border: 0px;
+}
+:-webkit-full-screen #canvas {
+  width: 100%;
+  height: 100%;
+}
+div.gm4html5_div_class {
+  margin: 0px;
+  padding: 0px;
+  border: 0px;
+}
+:-webkit-full-screen {
+  width: 100%;
+  height: 100%;
+}
+#owner-hack-toggle {
+  position: fixed;
+  top: 8px;
+  left: 8px;
+  z-index: 2147483647;
+  background: #1a1a1a;
+  color: #00ff66;
+  border: 2px solid #00ff66;
+  padding: 8px 12px;
+  cursor: pointer;
+  font-family: monospace;
+  font-size: 13px;
+  font-weight: bold;
+  touch-action: manipulation;
+  -webkit-user-select: none;
+  user-select: none;
+}
+#owner-hack-panel {
+  display: none;
+  position: fixed;
+  top: 48px;
+  left: 8px;
+  z-index: 2147483647;
+  width: 260px;
+  background-color: #1a1a1a;
+  color: #00ff66;
+  border: 2px solid #00ff66;
+  padding: 12px;
+  font-family: monospace;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.9);
+  touch-action: manipulation;
+}
+.hack-btn {
+  background-color: #262626;
+  color: #ffffff;
+  border: 1px solid #00ff66;
+  padding: 8px 10px;
+  cursor: pointer;
+  text-align: left;
+  font-family: inherit;
+  font-size: 12px;
+  touch-action: manipulation;
+}
+</style>
 </head>
 
 <body>
-    <div id="owner-bar">
-        <button id="owner-hack-toggle" type="button">🏈 Owner Hack</button>
-    </div>
+<button id="owner-hack-toggle" type="button">🏈 Owner</button>
 
-    <div id="owner-hack-panel">
-        <div style="display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid #00ff66; padding-bottom:6px; margin-bottom:10px;">
-            <strong>OWNER SUITE</strong>
-            <button id="close-owner-hack" type="button" style="background:none; border:none; color:#00ff66; cursor:pointer; font-weight:bold;">[X]</button>
-        </div>
-        <div style="display:flex; flex-direction:column; gap:8px;">
-            <button class="hack-btn" id="hack-cc" type="button">+100 Coaching Credits</button>
-            <button class="hack-btn" id="hack-5000" type="button">Set 5,000 Coaching Credits</button>
-            <button class="hack-
+<div id="owner-hack-panel">
+  <div style="display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid #00ff66; padding-bottom:6px; margin-bottom:10px;">
+    <strong>OWNER SUITE</strong>
+    <button id="close-owner-hack" type="button" style="background:none; border:none; color:#00ff66; cursor:pointer; font-weight:bold; font-size:14px; padding:4px 8px;">[X]</button>
+  </div>
+  <div style="display:flex; flex-direction:column; gap:8px;">
+    <button class="hack-btn" id="hack-5000" type="button">Set 5,000 Coaching Credits</button>
+    <button class="hack-btn" id="hack-cc" type="button">+100 Coaching Credits</button>
+    <button class="hack-btn" id="hack-cap" type="button">Max Salary Cap ($500M)</button>
+    <button class="hack-btn" id="hack-morale" type="button">100% Team Fans</button>
+    <button class="hack-btn" id="hack-inspect" type="button" style="border-color:#ffcc00; color:#ffcc00;">🔍 Show Save Data</button>
+  </div>
+  <p id="owner-hack-status" style="margin:10px 0 0; font-size:11px; color:#00ff66; white-space:pre-wrap; max-height:140px; overflow-y:auto;">
+    Tap a button above.
+  </p>
+</div>
+
+<div class="gm4html5_div_class" id="gm4html5_div_id">
+  <img src="html5game/splash.png" id="GM4HTML5_loadingscreen" alt="GameMaker:HTML5 loading screen" style="display:none;"/>
+  <canvas id="canvas" width="853" height="480">
+    <p>Your browser doesn't support HTML5 canvas.</p>
+  </canvas>
+</div>
+
+<script type="text/javascript" src="html5game/RetroBowl.js"></script>
+
+<script>
+window.addEventListener("load", function() {
+  window.PokiSDK_OK = false;
+  if (typeof GameMaker_Init === "function") {
+    GameMaker_Init();
+  }
+});
+</script>
+
+<script>
+(function initOwnerHack() {
+  const toggleBtn = document.getElementById('owner-hack-toggle');
+  const closeBtn = document.getElementById('close-owner-hack');
+  const panel = document.getElementById('owner-hack-panel');
+  const statusEl = document.getElementById('owner-hack-status');
+
+  // Bind both touchstart and click while blocking GameMaker's window listeners from stealing the tap
+  function bindTap(el, handler) {
+    let handled = false;
+    el.addEventListener('touchstart', function(e) {
+      e.preventDefault();
+      e.stopPropagation();
+      e.stopImmediatePropagation();
+      handled = true;
+      handler(e);
+    }, { passive: false, capture: true });
+
+    el.addEventListener('click', function(e) {
+      e.preventDefault();
+      e.stopPropagation();
+      e.stopImmediatePropagation();
+      if (!handled) {
+        handler(e);
+      }
+      handled = false;
+    }, { capture: true });
+  }
+
+  // Also stop panel background taps from reaching the game canvas
+  ['touchstart', 'pointerdown', 'mousedown', 'click'].forEach(function(evtName) {
+    panel.addEventListener(evtName, function(e) {
+      e.stopPropagation();
+    }, { capture: false });
+  });
+
+  bindTap(toggleBtn, function() {
+    panel.style.display = panel.style.display === 'block' ? 'none' : 'block';
+  });
+
+  bindTap(closeBtn, function() {
+    panel.style.display = 'none';
+  });
+
+  // Deep-search GameMaker objects AND localStorage save strings
+  function modifyGameVar(varName, modifierFn, label) {
+    let found = false;
+
+    // 1. Search window and one level inside GameMaker global objects
+    if (typeof window[varName] === 'number') {
+      window[varName] = modifierFn(window[varName]);
+      found = true;
+    }
+    if (!found) {
+      for (let k in window) {
+        try {
+          let obj = window[k];
+          if (obj && typeof obj === 'object' && typeof obj[varName] === 'number') {
+            obj[varName] = modifierFn(obj[varName]);
+            found = true;
+            break;
+          }
+        } catch (err) {}
+      }
+    }
+
+    // 2. Also update the saved INI/JSON string in localStorage so it persists on reload
+    for (let i = 0; i < localStorage.length; i++) {
+      const key = localStorage.key(i);
+      const raw = localStorage.getItem(key);
+      if (raw && raw.indexOf('coach_credit') !== -1 && varName === '_9n') {
+        const updated = raw.replace(/(coach_credit\s*=\s*"?)(\d+)("?)/i, function(_, p1, num, p3) {
+          return p1 + modifierFn(parseInt(num, 10)) + p3;
+        });
+        if (updated !== raw) {
+          localStorage.setItem(key, updated);
+          found = true;
+        }
+      }
+      if (raw && raw.indexOf('salary_cap') !== -1 && varName === '_7t') {
+        const updated = raw.replace(/(salary_cap\s*=\s*"?)(\d+)("?)/i, function(_, p1, num, p3) {
+          return p1 + modifierFn(parseInt(num, 10)) + p3;
+        });
+        if (updated !== raw) {
+          localStorage.setItem(key, updated);
+          found = true;
+        }
+      }
+    }
+
+    statusEl.style.color = found ? '#00ff66' : '#ffcc00';
+    statusEl.textContent = found
+      ? '✅ ' + label + '! Reload or switch screens to see it.'
+      : '⚠️ Not found yet — tap "Show Save Data" so we can see your save format.';
+  }
+
+  bindTap(document.getElementById('hack-5000'), function() {
+    modifyGameVar('_9n', () => 5000, '5,000 Coaching Credits set');
+  });
+
+  bindTap(document.getElementById('hack-cc'), function() {
+    modifyGameVar('_9n', (val) => val + 100, '+100 Coaching Credits');
+  });
+
+  bindTap(document.getElementById('hack-cap'), function() {
+    modifyGameVar('_7t', () => 500, 'Salary Cap set to $500M');
+  });
+
+  bindTap(document.getElementById('hack-morale'), function() {
+    modifyGameVar('_fC', () => 100, 'Fans set to 100%');
+  });
+
+  bindTap(document.getElementById('hack-inspect'), function() {
+    let out = '';
+    for (let i = 0; i < localStorage.length; i++) {
+      const key = localStorage.key(i);
+      const val = localStorage.getItem(key) || '';
+      out += key + ':\n' + val.slice(0, 220) + '\n\n';
+    }
+    statusEl.style.color = '#00ff66';
+    statusEl.textContent = out || 'No localStorage entries yet. Start a career first!';
+  });
+})();
+</script>
+</body>
+</html>
